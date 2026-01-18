@@ -1,0 +1,11 @@
+# Python requirements for File Upload Testing
+# Install with: pip install -r requirements.txt
+
+requests>=2.31.0
+termcolor>=2.3.0
+colorama>=0.4.6
+# python-magic depends on libmagic and often fails on Windows.
+# Use python-magic-bin on Windows for a smoother install.
+python-magic>=0.4.27; platform_system != "Windows"
+python-magic-bin>=0.4.14; platform_system == "Windows"
+pillow>=10.0.0

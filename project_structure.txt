@@ -1,0 +1,51 @@
+Folder PATH listing for volume Local Disk 
+Volume serial number is F4F0-69EA
+C:.
+|   project_structure.txt
+|   README.md
+|   
++---docs
+|       risk_analysis.md
+|       usage_guide.md
+|       
++---payloads
+|   +---polyglots
+|   |       gif_php_polyglot.php
+|   |       jpeg_php_polyglot.php
+|   |       png_php_polyglot.php
+|   |       polyglot_generator.py
+|   |       shell.gif.php
+|   |       shell.jpg.php
+|   |       shell.png.php
+|   |       
+|   +---reverse_shells
+|   |       reverse_shell.py
+|   |       reverse_shell.sh
+|   |       
+|   \---webshells
+|       +---aspx
+|       +---jsp
+|       \---php
+|               advanced_shell.php
+|               shell.php.jpg
+|               shell.phtml
+|               shell_nullbyte.php%00.jpg
+|               simple_shell.php
+|               
++---reports
+|   \---templates
+|           testing_checklist.md
+|           
++---results
+|   \---screenshots
+|           README.md
+|           
++---scripts
+|       setup.sh
+|       test_runner.sh
+|       
+\---tests
+        interactive_tester.py
+        requirements.txt
+        upload_tests.py
+        

